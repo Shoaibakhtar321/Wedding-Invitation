@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  /* Pakistani & Islamic Luxury Palette */
+  --color-emerald: #123D32;
+  --color-emerald-royal: #174C3B;
+  --color-gold: #C6A15B;
+  --color-gold-dim: #A68341;
+  --color-goldDim: #A68341;
+  --color-champagne: #E5D3A3;
+  --color-parchment: #F8F3E9;
+  --color-cream: #F1E7D5;
+  --color-surface: #F1E7D5;
+  --color-burgundy: #702D3A;
+  --color-crimson: #9B1B30;
+  --color-crimson-soft: #B83248;
+  --color-marigold: #D49B2A;
+
+  /* Semantic aliases */
+  --color-ink: #1A2421;
+  --color-muted: #55615C;
+  --color-blush: #E5D3A3;
+  --color-rose: #702D3A;
+  --color-sage: #174C3B;
+  --color-mist: #EFE5D3;
+  --color-mist-hover: #E5D7BF;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-ui: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  --font-arabic: "Amiri", serif;
+
+  --transition-speed: 350ms;
+}
+
+@layer base {
+  :root {
+    --background: var(--color-parchment);
+    --foreground: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --transition-speed: 0ms !important;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+@import '@/tokens/index.css';
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-parchment text-ink font-ui antialiased;
+  }
+
+  ::selection {
+    @apply bg-champagne/60 text-emerald;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2 ring-offset-parchment;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .mughal-arch {
+    border-top-left-radius: 9999px;
+    border-top-right-radius: 9999px;
+  }
+
+  .urdu-text {
+    font-family: var(--font-urdu);
+    line-height: 2.25;
+  }
+
+  .arabic-text {
+    font-family: var(--font-arabic);
+    line-height: 2;
+  }
+}

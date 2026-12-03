@@ -1,0 +1,1 @@
+export { CoupleSection } from './CoupleSection'
